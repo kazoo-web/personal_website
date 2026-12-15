@@ -182,7 +182,7 @@ function tabs() {
     : [['role', 'Can do / want to'], ['combined', 'Combined']];
 }
 function render() {
-  $('#titlebar').innerHTML = `<h1>Definitive · Sr. Director, Culture &amp; Programs</h1>${VIEW === 'katherine'
+  $('#titlebar').innerHTML = `<h1>Definitive Healthcare · Sr. Director, Culture &amp; Programs</h1>${VIEW === 'katherine'
     ? `<button class="star ${tab === 'who' ? 'on' : ''}" data-tab="who" title="Who I am — my notes">★</button><a class="star n" href="../jeannine/" title="Jeannine’s view">J</a>`
     : `<a class="star n" href="../katherine/" title="Katherine’s view">K</a>`}`;
   $('#subtitle').textContent = VIEW === 'natan' ? '' : 'Katherine’s workspace';
